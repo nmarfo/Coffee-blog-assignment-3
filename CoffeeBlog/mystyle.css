@@ -1,0 +1,81 @@
+body{
+    font-family: arial;
+}
+img{
+    max-width: 100%;
+}
+p{
+    line-height: 2;
+}
+a{
+    color:white;
+    text-decoration: none;
+}
+/*header*/
+header{
+    background-image: url(./coffee-images-main/banner.jpg);
+    background-size: cover;
+    color: white;
+    text-align: center;
+    height: 300px;
+}
+.menu{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.main-flex{
+    display: flex;
+}
+main{
+    width: 70%;
+    margin-right: 20px;
+}
+/*main*/
+.container{
+    width: 80;
+    margin-left: auto;
+    margin-right: auto;
+}
+.btn-more{
+    display: inline-block;
+    background-color: black;
+    color:white;
+    text-decoration: none;
+    padding:20px;
+    margin-bottom: 20px;
+}
+.btn-more2{
+    display: inline-block;
+    background-color:brown;
+    color:white;
+    text-decoration: none;
+    padding:20px;
+    margin-bottom: 20px;
+}
+
+/* footer{
+    color:white;
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+footer h2{
+    padding: 10px;
+    margin-bottom: 0px;
+    margin-top: 1px;
+}
+.footer-words{
+    font-size: small;
+    display: flex;
+    justify-self: center;
+    gap: 20px;
+} */
+.about-container{
+    display: flex;
+
+}
+.about-container img{
+    width: 50%;
+    margin-right: 20px;
+}
